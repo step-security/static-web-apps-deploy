@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "Azure/static-web-apps-deploy",
+    "synced_tag": "v1",
+    "synced_commit": "1a947af9992250f3bc2e68ad0754c0b0c11566c9",
+    "archived": false
+  }
+}
